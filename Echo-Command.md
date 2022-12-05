@@ -1,9 +1,9 @@
 ```
 #!/bin/bash
 
-message="Bash script is the best"
+message="Bash script is the best!"
 
-# print exacly the text
+# print exactly the text as it is defined
 echo 'The message is: $message'
 
 # print the actual value of a variable
