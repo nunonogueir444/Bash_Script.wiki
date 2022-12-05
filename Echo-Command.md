@@ -9,3 +9,5 @@ echo 'The message is: $message'
 # print the actual value of a variable
 echo "The message is: $message"
 ```
+
+-> [DOWNLOAD script file](https://github.com/G4NST3/Bash_Script/blob/main/bash_scripts/echo.sh)
