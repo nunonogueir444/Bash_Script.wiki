@@ -1,5 +1,4 @@
-The first and universal try in every computer language
-
+The first and universal attempt at all computer languages:
 
 ```
 #!/bin/bash
