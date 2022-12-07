@@ -3,4 +3,4 @@
 # Local Variables
 - To view local environment variables use the `set` command.
 
-### _**All global environment variables displayed using the `env` or `printenv` commands appear in the `set` command’s output.**_
+> _**All global environment variables displayed using the `env` or `printenv` commands appear in the `set` command’s output.**_
