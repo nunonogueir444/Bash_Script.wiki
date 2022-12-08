@@ -1,4 +1,4 @@
-### Numeric Comparisons
+# Numeric Comparisons
 
 | Comparison | Description |
 | --- | --- |
@@ -11,7 +11,7 @@
 
 ***
 
-### String Comparisons
+# String Comparisons
 
 | Comparison| Description |
 | --- | --- |
