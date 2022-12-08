@@ -9,8 +9,6 @@
 | n1 -lt n2 | Checks if n1 is less than n2 |
 | n1 -ne n2 | Checks if n1 is not equal to n2 |
 
-***
-
 # String Comparisons
 
 | Comparison| Description |
