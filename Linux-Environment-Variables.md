@@ -1,8 +1,20 @@
 # Global Variables
 - To view global environment variables use the `env` or the `printenv` command.
+<br/>
 
 # Local Variables
 - To view local environment variables use the `set` command.
+<br/>
+
+# User-Defined Variables
+- Set string value without spaces: `my_var=Linux`
+
+- Set string value with spaces: `my_var="Gnu Linux"`
+
+- Set number value: `my_var=7625`
+
+> User-Defined Variables will only be visible in the shell process being used
+<br/>
 
 # Print Variable
 - To print the variable value just use `echo $VARIABLE`. Example: `echo $USER`
