@@ -1,5 +1,7 @@
 # Description
 
+Create a variable with a string value and show 2 diferent types of echo.
+
 # Code
 ```
 #!/bin/bash
