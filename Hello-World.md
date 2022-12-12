@@ -2,8 +2,8 @@ The first and universal attempt at all computer languages:
 
 ```
 #!/bin/bash
-message="Hello World"
-echo $message
+
+echo "Hello World!"
 ```
 
 
