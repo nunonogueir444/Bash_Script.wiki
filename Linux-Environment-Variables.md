@@ -13,6 +13,8 @@
 
 - Set number value: `my_var=7625`
 
+- Unset Variable: `unset my_var`
+
 > User-Defined Variables will only be visible in the shell process being used
 <br/>
 
