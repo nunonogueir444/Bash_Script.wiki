@@ -1,6 +1,8 @@
 # Description
 The first and universal attempt at all computer languages.
 
+Write a simple message in the shell.
+
 # Code
 ```
 #!/bin/bash
