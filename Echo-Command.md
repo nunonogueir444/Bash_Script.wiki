@@ -10,4 +10,4 @@ echo 'The message is: $message'
 echo "The message is: $message"
 ```
 
--> [DOWNLOAD script file](https://github.com/G4NST3/Bash_Script/blob/main/bash_scripts/echo.sh)
+-> [DOWNLOAD script file echo.sh](https://github.com/G4NST3/Bash_Script/blob/main/bash_scripts/echo.sh)
