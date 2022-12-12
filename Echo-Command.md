@@ -1,3 +1,6 @@
+# Description
+
+# Code
 ```
 #!/bin/bash
 
@@ -10,4 +13,5 @@ echo 'The message is: $message'
 echo "The message is: $message"
 ```
 
+# Download
 -> [DOWNLOAD script file echo.sh](https://github.com/G4NST3/Bash_Script/blob/main/bash_scripts/echo.sh)
