@@ -7,4 +7,4 @@ echo "Hello World!"
 ```
 
 
-->[DOWNLOAD script file](https://github.com/G4NST3/Bash_Script/blob/main/bash_scripts/hello_world.sh)
+-> [DOWNLOAD script file](https://github.com/G4NST3/Bash_Script/blob/main/bash_scripts/hello_world.sh)
