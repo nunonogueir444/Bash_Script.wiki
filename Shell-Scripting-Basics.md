@@ -45,10 +45,20 @@
   | heredoc> | `test 3` |
   | heredoc> | `INPUT_DATA` |
   | 3  6  21| |
+<br>
 
 # Pipes
 - To send the output of one command to the input of another command we use `command1 | command2`. It is like a Output Redirection `command > outputfile` then a Input Redirection `command < inputfile` without the need for a file. Example:
 ```
 fc-list : family | sort
 ```
-> This command [`fc-list`](https://www.geeksforgeeks.org/fc-list-command-in-linux-with-examples/) list the available fonts and font styles installed in the system.
+> The command [`fc-list`](https://www.geeksforgeeks.org/fc-list-command-in-linux-with-examples/) list the available fonts and font styles installed in the system.
+
+- There is no limit to the number of the Pipes we can use. Examples:
+```
+fc-list : family | sort | more
+```
+```
+fc-list : family | sort > FONT_LIST_SORTED
+```
+
