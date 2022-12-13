@@ -16,3 +16,6 @@
   ```
   date_var=$(date)
   ```
+
+# Redirecting Input and Output
+- ## Output redirection
