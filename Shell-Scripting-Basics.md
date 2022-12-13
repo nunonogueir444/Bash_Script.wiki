@@ -18,4 +18,12 @@
   ```
 
 # Redirecting Input and Output
-- ## Output redirection
+## Output redirection
+- To send the output from a command to a file we use `command > outputfile`. Examples:
+
+  | same Shell directory | different Shell directory |
+  | :---: | :---|
+  | `date > test_file_date.txt` | `date > /DIRECTORY_YOU_WANT/test_file_date.txt` |
+<br>
+
+## Input Redirection 
