@@ -27,3 +27,8 @@
 <br>
 
 ## Input Redirection 
+- To take the content of a file and redirects it to a command we use `command < inputfile`. Examples using the [`wc`](https://www.tutorialspoint.com/unix_commands/wc.htm) command:
+
+  | same Shell directory | different Shell directory |
+  | :---: | :---|
+  | `wc < test_file_date.txt` | `wc < /DIRECTORY_YOU_WANT/test_file_date.txt` |
