@@ -26,7 +26,7 @@
   | `date > test_file_date.txt` | `date > /DIRECTORY_YOU_WANT/test_file_date.txt` |
 <br>
 
-## Input Redirection 
+## Input Redirection
 - To take the content of a file and redirects it to a command we use `command < inputfile`. Examples using the [`wc`](https://www.tutorialspoint.com/unix_commands/wc.htm) command:
 
   | same Shell directory | different Shell directory |
@@ -45,3 +45,10 @@
   | heredoc> | `test 3` |
   | heredoc> | `INPUT_DATA` |
   | 3  6  21| |
+
+# Pipes
+- To send the output of one command to the input of another command we use `command1 | command2`. It is like a Output Redirection `command > outputfile` then a Input Redirection `command < inputfile` without the need for a file. Example:
+```
+fc-list : family | sort
+```
+> This command [`fc-list`](https://www.geeksforgeeks.org/fc-list-command-in-linux-with-examples/) list the available fonts and font styles installed in the system.
