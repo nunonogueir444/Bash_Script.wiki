@@ -32,3 +32,16 @@
   | same Shell directory | different Shell directory |
   | :---: | :---|
   | `wc < test_file_date.txt` | `wc < /DIRECTORY_YOU_WANT/test_file_date.txt` |
+<br>
+
+## Inline Input Redirection
+- To specify the data for Input Redirection on the command line instead of in a file we use `command << marker`. Example:
+
+  | Shell | Input command |
+  |---:|:---|
+  | user@hostname $ | `wc << INPUT_DATA` |
+  | heredoc> | `test 1` |
+  | heredoc> | `test 2` |
+  | heredoc> | `test 3` |
+  | heredoc> | `INPUT_DATA` |
+  | 3  6  21| |
