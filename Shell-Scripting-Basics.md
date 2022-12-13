@@ -59,6 +59,6 @@ fc-list : family | sort
 fc-list : family | sort | more
 ```
 ```
-fc-list : family | sort > FONT_LIST_SORTED
+fc-list : family | sort > FONT_LIST_SORTED.txt
 ```
 
