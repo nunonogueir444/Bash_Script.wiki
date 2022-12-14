@@ -1,5 +1,4 @@
 # if-then Statement
-## Description
 ## Code
 ```
 if command
@@ -13,7 +12,7 @@ if command; then
  commands
 fi
 ```
-## Download
+-> [DOWNLOAD script file if-then.sh](https://github.com/nunonogueir444/Shell_Script/blob/main/bash_scripts/if-then.sh)
 
 
 # if-then-else Statement
