@@ -109,5 +109,5 @@
   var_1=5
   var_2=7
   var_3=8
-  var_4=$[$var1 * ($var2 - $var3)]
+  var_4=$[$var_1 * ($var_2 - $var_3)]
   ```
