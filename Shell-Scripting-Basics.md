@@ -64,4 +64,22 @@ fc-list : family | sort > FONT_LIST_SORTED.txt
 <br>
 
 # Performing Math
+## `expr` Command
+- The `expr` command allowed the processing of equations from the command line. Example:
+```
+expr 4 + 2
+```
 
+- `expr` Command Operators:
+
+  | Operator | Description |
+  |---|---|
+  | `ARG1 \| ARG2` | Returns ARG1 if neither argument is null or zero; otherwise, returns ARG2 |
+  | ARG1 & ARG2 | Returns ARG1 if neither argument is null or zero; otherwise, returns 0 |
+  |  |  |
+  |  |  |
+  |  |  |
+  |  |  |
+  |  |  |
+  |  |  |
+  |  |  |
