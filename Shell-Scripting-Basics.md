@@ -97,17 +97,29 @@
   | `length STRING` | Returns the numeric length of the string STRING |
   | `+ TOKEN` | Interprets TOKEN as a string, even if it’s a keyword |
   | `(EXPRESSION)` | Returns the value of EXPRESSION |
-  - **IMPORTANT NOTE:** Standard operators work fine in the `expr` Command but problems can occur when we use them from a script or the command line. Many of the `expr` Command Operators have other meanings in the Shell (such as the `*` - asterisk ) and to solve this problem, we need to use the Shell Escape Character (the `\` - backslash) to identify any characters that may be misinterpreted by the Shell. Example: `expr 3 \* 4`
+
+- **IMPORTANT NOTE:** Standard operators work fine in the `expr` Command but problems can occur when we use them from a script or the command line. Many of the `expr` Command Operators have other meanings in the Shell (such as the `*` - asterisk ) and to solve this problem, we need to use the Shell Escape Character (the `\` - backslash) to identify any characters that may be misinterpreted by the Shell. Example: `expr 3 \* 4`
+<br>
 
 ## Using brackets
 - In Bash, when assigning a mathematical value to a variable, you can enclose the mathematical equation using a dollar sign and square brackets `$[OPERATION]`. Examples:
   ```
-  var_1=$[3 + 4]
-  var_2=$[$var_1 * 2]
+  var_1=$[3+4]
   ```
   ```
-  var_1=5
-  var_2=7
-  var_3=8
-  var_4=$[$var_1 * ($var_2 - $var_3)]
+  var_2=$[$var_1*2]
   ```
+<br>
+
+- Using brackets makes Shell math much easier than with the `expr` Command. Example:
+  ```
+  var_1=2
+  var_2=3
+  var_3=4
+  var_4=$[$var_1*($var_2+$var_3)]
+  ```
+<br>
+
+- **IMPORTANT NOTES:**
+  - When using the square brackets method for calculating equations, we don’t need to worry about the multiplication symbol, or any other characters, being misinterpreted by the Shell. The Shell knows that it’s not a wildcard character because it is within the square brackets.
+  - The Bash Shell mathematical operators support only integer arithmetic.
