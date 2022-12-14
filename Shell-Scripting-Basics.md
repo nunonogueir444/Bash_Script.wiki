@@ -76,10 +76,22 @@ expr 4 + 2
   |---|---|
   | `ARG1 \| ARG2` | Returns ARG1 if neither argument is null or zero; otherwise, returns ARG2 |
   | ARG1 & ARG2 | Returns ARG1 if neither argument is null or zero; otherwise, returns 0 |
-  |  |  |
-  |  |  |
-  |  |  |
-  |  |  |
-  |  |  |
-  |  |  |
-  |  |  |
+  | ARG1 < ARG2 | Returns 1 if ARG1 is less than ARG2; otherwise, returns 0 |
+  | ARG1 <= ARG2 | Returns 1 if ARG1 is less than or equal to ARG2; otherwise, returns 0 |
+  | ARG1 = ARG2 | Returns 1 if ARG1 is equal to ARG2; otherwise, returns 0 |
+  | ARG1 != ARG2 | Returns 1 if ARG1 is not equal to ARG2; otherwise, returns 0 |
+  | ARG1 >= ARG2 | Returns 1 if ARG1 is greater than or equal to ARG2; otherwise, returns 0 |
+  | ARG1 > ARG2 | Returns 1 if ARG1 is greater than ARG2; otherwise, returns 0 |
+  | ARG1 + ARG2 | Returns the arithmetic sum of ARG1 and ARG2 |
+  | ARG1 - ARG2 | Returns the arithmetic difference of ARG1 and ARG2 |
+  | ARG1 * ARG2 | Returns the arithmetic product of ARG1 and ARG2 |
+  | ARG1 / ARG2 | Returns the arithmetic quotient of ARG1 divided by ARG2 |
+  | ARG1 % ARG2 | Returns the arithmetic remainder of ARG1 divided by ARG2 |
+  | STRING : REGEXP | Returns the pattern match if REGEXP matches a pattern in STRING |
+  | match STRING REGEXP | Returns the pattern match if REGEXP matches a pattern in STRING |
+  | substr STRING POS LENGTH | Returns the substring LENGTH characters in length, starting at position POS (starting at 1) |
+  | index STRING CHARS | Returns position in STRING where CHARS is found; otherwise, returns 0 |
+  | length STRING | Returns the numeric length of the string STRING |
+  | + TOKEN | Interprets TOKEN as a string, even if it’s a keyword |
+  | (EXPRESSION) | Returns the value of EXPRESSION |
+> Standard operators work fine in the `expr` Command but problems can occur when we use them from a script or the command line. Many of the `expr` Command operators have other meanings in the Shell (such as the `*` - asterisk ) and to solve this problem, we need to use the Shell escape character (the `\` - backslash) to identify any characters that may be misinterpreted by the Shell. Example: `expr 3 \* 4`
