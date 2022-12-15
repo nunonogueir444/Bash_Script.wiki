@@ -1,10 +1,10 @@
-- We use the hashtag `#` character in the begining of the code line. Example:
+- We use the hash `#` character in the beginning of the code line. Example:
   ```
   # Print the following text
   echo 'The variable is xpto'
   ```
 
-- To comment several code lines we use `: <<'COMMENT'` in the begining and only `COMMENT` or other word or indentification type in the end of what we want to comment. Examples:
+- To comment several code lines we use `: <<'COMMENT'` in the beginning and only `COMMENT` or other word/identification type in the end of what we want to comment. Examples:
   ```
   : <<'COMMENT'
   All
