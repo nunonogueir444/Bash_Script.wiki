@@ -17,8 +17,7 @@
 # if-then-else Statement
 - if-then Statement syntax:
   ```
-  if COMMAND
-  then
+  if COMMAND; then
    COMMANDS
   else
    COMMANDS
