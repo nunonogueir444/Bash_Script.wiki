@@ -28,6 +28,6 @@
   too
   /////
   ```
--> [DOWNLOAD script file comments.sh](https://github.com/nunonogueir444/Shell_Script/blob/main/bash_scripts/comments.sh)
+  -> [DOWNLOAD script file comments.sh](https://github.com/nunonogueir444/Shell_Script/blob/main/bash_scripts/comments.sh)
 
 
