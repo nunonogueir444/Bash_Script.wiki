@@ -1,6 +1,4 @@
-# Description
-
-Create a variable with a string value and show 2 diferent types of echo.
+- Create a variable with a string value and show 2 diferent types of echo.
 
 # Code
 ```
@@ -15,5 +13,4 @@ echo 'The message is: $message'
 echo "The message is: $message"
 ```
 
-# Download
 -> [DOWNLOAD script file echo.sh](https://github.com/G4NST3/Bash_Script/blob/main/bash_scripts/echo.sh)
