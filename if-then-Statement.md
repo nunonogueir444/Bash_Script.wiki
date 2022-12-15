@@ -1,14 +1,14 @@
 # if-then Statement
 - if-then Statement syntax:
   ```
-  if COMMAND
+  if CONDITIONS
   then
    COMMANDS
   fi
   ```
   or
   ```
-  if COMMAND; then
+  if CONDITIONS; then
    COMMANDS
   fi
   ```
@@ -17,7 +17,7 @@
 # if-then-else Statement
 - if-then Statement syntax:
   ```
-  if COMMAND; then
+  if CONDITIONS; then
    COMMANDS
   else
    COMMANDS
@@ -26,3 +26,25 @@
   -> [DOWNLOAD script file if-then-else.sh](https://github.com/nunonogueir444/Shell_Script/blob/main/bash_scripts/if-then-else.sh)
 
 # if Nested
+- hhhhhh
+  ```
+  if CONDITIONS_1; then
+    COMMANDS
+  else
+    if CONDITIONS_2; then
+      COMMANDS
+    fi
+    if CONDITIONS_3; then
+      COMMANDS
+    fi
+  fi
+  ```
+  ```
+  if CONDITIONS_1; then
+    COMMANDS
+  elif CONDITIONS_2; then
+    COMMANDS
+  elif CONDITIONS_3; then
+    COMMANDS
+  fi
+  ```
