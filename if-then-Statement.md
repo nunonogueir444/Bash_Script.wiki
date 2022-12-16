@@ -37,15 +37,24 @@
     if CONDITIONS_3; then
       COMMANDS
     fi
+    if CONDITIONS_4; then
+      COMMANDS
+    fi
   fi
   ```
   ```
   if CONDITIONS_1; then
     COMMANDS
-  elif CONDITIONS_2; then
-    COMMANDS
-  elif CONDITIONS_3; then
-    COMMANDS
+    else
+    if CONDITIONS_2; then
+      COMMANDS
+    elif CONDITIONS_3; then
+      COMMANDS
+    elif CONDITIONS_4; then
+      COMMANDS
+    fi
   fi
   ```
   -> [DOWNLOAD script file ifnested.sh](https://github.com/nunonogueir444/Shell_Script/blob/main/bash_scripts/ifnested.sh)
+
+
